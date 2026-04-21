@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pure Oils Website - Technical Specification</title>
+  <style>
+    @page { size: A4; margin: 2cm; }
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+    h1 { color: #2D5016; border-bottom: 3px solid #D4A017; padding-bottom: 10px; }
+    h2 { color: #2D5016; margin-top: 30px; }
+    h3 { color: #6B7B3A; }
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+    th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+    th { background-color: #2D5016; color: white; }
+    tr:nth-child(even) { background-color: #f9f9f9; }
+    .color-swatch { display: inline-block; width: 30px; height: 30px; vertical-align: middle; border: 1px solid #333; }
+    code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+    pre { background: #f4f4f4; padding: 15px; border-radius: 5px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h1>PURE OILS WEBSITE - TECHNICAL SPECIFICATION</h1>
+  
+  <h2>1. PROJECT OVERVIEW</h2>
+  <table>
+    <tr><th>Field</th><th>Details</th></tr>
+    <tr><td>Project Name</td><td>Pure Oils Catalog Website</td></tr>
+    <tr><td>Project Type</td><td>Informational Product Catalog</td></tr>
+    <tr><td>Core Functionality</td><td>Showcase cold press and refined oils with product filtering, company information, and contact form</td></tr>
+    <tr><td>Target Users</td><td>Retail customers, bulk buyers, restaurants</td></tr>
+    <tr><td>Location</td><td>C:\MyWebsite</td></tr>
+  </table>
+
+  <h2>2. TECH STACK</h2>
+  <table>
+    <tr><th>Component</th><th>Technology</th><th>Version</th></tr>
+    <tr><td>Framework</td><td>Next.js</td><td>16.2.4</td></tr>
+    <tr><td>Language</td><td>TypeScript</td><td>Latest</td></tr>
+    <tr><td>Styling</td><td>Tailwind CSS</td><td>v4</td></tr>
+    <tr><td>Deployment</td><td>Vercel</td><td>Free tier</td></tr>
+  </table>
+
+  <h2>3. COLOR PALETTE</h2>
+  <table>
+    <tr><th>Role</th><th>Color</th><th>Hex Code</th></tr>
+    <tr><td>Primary</td><td>Golden Amber</td><td><span class="color-swatch" style="background:#D4A017"></span> #D4A017</td></tr>
+    <tr><td>Secondary</td><td>Deep Forest Green</td><td><span class="color-swatch" style="background:#2D5016"></span> #2D5016</td></tr>
+    <tr><td>Background</td><td>Warm Cream</td><td><span class="color-swatch" style="background:#FDF8F0"></span> #FDF8F0</td></tr>
+    <tr><td>Text</td><td>Dark Brown</td><td><span class="color-swatch" style="background:#3D2914"></span> #3D2914</td></tr>
+    <tr><td>Accent</td><td>Olive Green</td><td><span class="color-swatch" style="background:#6B7B3A"></span> #6B7B3A</td></tr>
+  </table>
+
+  <h2>4. PAGE STRUCTURE</h2>
+  <h3>4.1 Home Page (/)</h3>
+  <p>Hero section with background image, company tagline "Pure & Natural Oils", call-to-action button, feature section (3 points), featured products grid (4 products), call-to-action banner</p>
+
+  <h3>4.2 Products Page (/products)</h3>
+  <p>All products grid (8 products), filter buttons (All, Cold Press, Refined), product cards with image, name, description, benefits, sizes</p>
+
+  <h3>4.3 About Page (/about)</h3>
+  <p>Company mission and story, production process (3 steps: Selection, Extraction, Quality Check), quality commitment (4 pillars)</p>
+
+  <h3>4.4 Contact Page (/contact)</h3>
+  <p>Contact form (name, email, message fields), contact information (address, email, phone, business hours), success confirmation message</p>
+
+  <h2>5. PRODUCT CATALOG</h2>
+  <table>
+    <tr><th>ID</th><th>Product Name</th><th>Type</th><th>Sizes</th></tr>
+    <tr><td>1</td><td>Extra Virgin Olive Oil</td><td>Cold Press</td><td>250ml, 500ml, 1L, 3L</td></tr>
+    <tr><td>2</td><td>Coconut Oil</td><td>Cold Press</td><td>100ml, 250ml, 500ml, 1L</td></tr>
+    <tr><td>3</td><td>Sunflower Oil</td><td>Refined</td><td>1L, 2L, 5L, 10L</td></tr>
+    <tr><td>4</td><td>Mustard Oil</td><td>Cold Press</td><td>200ml, 500ml, 1L, 5L</td></tr>
+    <tr><td>5</td><td>Sesame Oil</td><td>Cold Press</td><td>100ml, 250ml, 500ml, 1L</td></tr>
+    <tr><td>6</td><td>Groundnut Oil</td><td>Cold Press</td><td>250ml, 500ml, 1L, 5L</td></tr>
+    <tr><td>7</td><td>Flaxseed Oil</td><td>Cold Press</td><td>100ml, 250ml, 500ml</td></tr>
+    <tr><td>8</td><td>Avocado Oil</td><td>Cold Press</td><td>250ml, 500ml, 1L, 3L</td></tr>
+  </table>
+
+  <h2>6. FEATURES</h2>
+  <ul>
+    <li>Responsive design (mobile, tablet, desktop)</li>
+    <li>Product type filtering (All / Cold Press / Refined)</li>
+    <li>Contact form with client-side validation</li>
+    <li>Static generation for fast loading</li>
+    <li>SEO-friendly metadata</li>
+    <li>Placeholder images from Unsplash</li>
+  </ul>
+
+  <h2>7. DEPLOYMENT</h2>
+  <table>
+    <tr><th>Item</th><th>Details</th></tr>
+    <tr><td>Platform</td><td>Vercel</td></tr>
+    <tr><td>Build Command</td><td>npm run build</td></tr>
+    <tr><td>Output Directory</td><td>.next</td></tr>
+    <tr><td>Custom Domain</td><td>Supported after upgrade</td></tr>
+  </table>
+
+  <h2>8. COMMANDS</h2>
+  <pre># Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start</pre>
+
+  <h2>9. NOTES</h2>
+  <ol>
+    <li>All images use Unsplash placeholders - replace with actual product images</li>
+    <li>Contact form stores data client-side only - integrate with backend service for production</li>
+    <li>Colors configured in globals.css as CSS variables</li>
+    <li>Brand name: "Pure Oils"</li>
+  </ol>
+
+  <p style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #ccc; color: #666;">
+    <strong>Document Created:</strong> April 21, 2026<br>
+    <strong>Status:</strong> Build Verified Successfully
+  </p>
+</body>
+</html>

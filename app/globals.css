@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --golden-amber: #D4A017;
+  --forest-green: #2D5016;
+  --warm-cream: #FDF8F0;
+  --dark-brown: #3D2914;
+  --olive-green: #6B7B3A;
+}
+
+@theme inline {
+  --color-primary: var(--golden-amber);
+  --color-secondary: var(--forest-green);
+  --color-background: var(--warm-cream);
+  --color-foreground: var(--dark-brown);
+  --color-accent: var(--olive-green);
+}
+
+body {
+  background: var(--warm-cream);
+  color: var(--dark-brown);
+  font-family: Arial, Helvetica, sans-serif;
+}
